@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="120 156 796 724"><defs>
+<linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="190" y1="240" x2="800" y2="840"><stop offset="0" stop-color="#62f0da"/><stop offset=".5" stop-color="#7aa6ff"/><stop offset="1" stop-color="#a98dff"/></linearGradient>
+<linearGradient id="short" gradientUnits="userSpaceOnUse" x1="300" y1="480" x2="500" y2="700"><stop offset="0" stop-color="#ffe48a"/><stop offset="1" stop-color="#f9b934"/></linearGradient>
+<linearGradient id="long" gradientUnits="userSpaceOnUse" x1="486" y1="670" x2="850" y2="220"><stop offset="0" stop-color="#f2a01f"/><stop offset=".5" stop-color="#ffc940"/><stop offset="1" stop-color="#ffeb9c"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round"><path d="M632 268A300 300 0 1 0 778 496" stroke="url(#ring)" stroke-width="76"/><path d="M344 522L486 670" stroke="url(#short)" stroke-width="120"/><path d="M486 670L836 236" stroke="url(#long)" stroke-width="120"/></g></svg>
